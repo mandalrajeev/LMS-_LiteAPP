@@ -1,0 +1,10 @@
+{
+  "name": "lms-platform",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test:client": "npm run test -w @lms/api-client",
+    "mock-api": "node tools/mock-api/server.mjs"
+  }
+}

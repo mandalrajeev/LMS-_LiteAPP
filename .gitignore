@@ -1,0 +1,15 @@
+bin/
+obj/
+.vs/
+*.user
+node_modules/
+.next/
+.expo/
+dist/
+.env
+.env.*
+!.env.example
+appsettings.Production.json
+*.log
+next-env.d.ts
+*.tsbuildinfo
